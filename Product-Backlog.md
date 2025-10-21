@@ -25,34 +25,34 @@
 ## Organizer:
 | # | User Story | Story Point | Risk Level | Half-Way Checkpoint? | Notes |
 |---|------------|------------ |------------|----------------------|-------|
-|20 |US 02.01.01 |8|M|Yes| |
-|21 |US 02.01.04 |3|L|Yes| |
-|22 |US 02.02.01 |5|L|Yes| |
-|23 |US 02.02.02 |8|H|No| |
-|24 |US 02.02.03 |8|H|No| |
-|25 |US 02.03.01 |5|M|No| |
-|26 |US 02.04.01 |5|M|Yes| |
-|27 |US 02.04.02 |3|L|Yes| |
-|28 |US 02.05.01 |5|M|Yes| |
-|29 |US 02.05.02 |5|M|Yes| |
-|30 |US 02.05.03 |8|H|Yes| |
-|31 |US 02.06.01 |3|L|Yes| |
-|32 |US 02.06.02 |3|L|Yes| |
-|33 |US 02.06.03 |3|L|Yes| |
-|34 |US 02.06.04 |5|M|Yes| |
-|35 |US 02.06.05 |3|L|No| |
-|36 |US 02.07.01 |5|M|No| |
-|37 |US 02.07.02 |3|L|No| |
-|38 |US 02.07.03 |3|M|No| |
+|20 |US 02.01.01 Create an event and generate a QR code|8|M|Yes| |
+|21 |US 02.01.04 Set the registration period|3|L|Yes| |
+|22 |US 02.02.01 View the waiting list|5|L|Yes| |
+|23 |US 02.02.02 See on a map where users joined from|8|H|No| |
+|24 |US 02.02.03 Enable/disable geolocation requirement|8|H|No| |
+|25 |US 02.03.01 Optionally limit the waiting list size|5|M|No| |
+|26 |US 02.04.01 Upload an event poster|5|M|Yes| |
+|27 |US 02.04.02 Update the event poster|3|L|Yes| |
+|28 |US 02.05.01 Send invitation notifications to selected users|5|M|Yes| |
+|29 |US 02.05.02 Set the number of attendees to register|5|M|Yes| |
+|30 |US 02.05.03 Draw a replacement when an invitee cancels/declines|8|H|Yes| |
+|31 |US 02.06.01 View the list of invited users|3|L|Yes| |
+|32 |US 02.06.02 View the list of canceled users|3|L|Yes| |
+|33 |US 02.06.03 View the final list of enrolled users|3|L|Yes| |
+|34 |US 02.06.04 Cancel users who did not sign up|5|M|Yes| |
+|35 |US 02.06.05 Export the final enrolled list as CSV|3|L|No| |
+|36 |US 02.07.01 Send a notification to all users on the waiting list|5|M|No| |
+|37 |US 02.07.02 Send a notification to all selected users|3|L|No| |
+|38 |US 02.07.03 Send a notification to all canceled users|3|M|No| |
 
 ## Admin:
 | # | User Story | Story Point | Risk Level | Half-Way Checkpoint? | Notes |
 |---|------------|------------ |------------|----------------------|-------|
-|39 |US 03.01.01 |5|M|No| |
-|40 |US 03.02.01 |5|M|No| |
-|41 |US 03.03.01 |3|L|No| |
-|42 |US 03.04.01 |3|L|No| |
-|43 |US 03.05.01 |3|L|No| |
-|44 |US 03.06.01 |3|L|No| |
-|45 |US 03.07.01 |5|M|No| |
-|46 |US 03.08.01 |8|M|No| |
+|39 |US 03.01.01 Remove events|5|M|No| |
+|40 |US 03.02.01 Remove profiles|5|M|No| |
+|41 |US 03.03.01 Remove images|3|L|No| |
+|42 |US 03.04.01 Browse events|3|L|No| |
+|43 |US 03.05.01 Browse profiles|3|L|No| |
+|44 |US 03.06.01 Browse and delete uploaded images|3|L|No| |
+|45 |US 03.07.01 Remove organizers that violate policy|5|M|No| |
+|46 |US 03.08.01 Review logs of notifications sent|8|M|No| |
