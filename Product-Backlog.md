@@ -23,6 +23,8 @@
 |19 |US 01.07.01 |5|M|Yes| |
 
 ## Organizer:
+| # | User Story | Story Point | Risk Level | Half-Way Checkpoint? | Notes |
+|---|------------|------------ |------------|----------------------|-------|
 |20 |US 02.01.01 |8|M|Yes| |
 |21 |US 02.01.04 |3|L|Yes| |
 |22 |US 02.02.01 |5|L|Yes| |
@@ -44,6 +46,8 @@
 |38 |US 02.07.03 |3|M|No| |
 
 ## Admin:
+| # | User Story | Story Point | Risk Level | Half-Way Checkpoint? | Notes |
+|---|------------|------------ |------------|----------------------|-------|
 |39 |US 03.01.01 |5|M|No| |
 |40 |US 03.02.01 |5|M|No| |
 |41 |US 03.03.01 |3|L|No| |
