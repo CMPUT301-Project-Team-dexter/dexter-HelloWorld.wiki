@@ -2,25 +2,25 @@
 ## User:
 | # | User Story | Story Point | Risk Level | Half-Way Checkpoint? | Notes |
 |---|------------|------------ |------------|----------------------|-------|
-|01 |US 01.01.01 |5|L|Yes| |
-|02 |US 01.01.02 |3|L|Yes| |
-|03 |US 01.01.03 |3|L|Yes| |
-|04 |US 01.01.04 |5|M|Yes| |
-|05 |US 01.02.01 |3|L|Yes| |
-|06 |US 01.02.02 |3|L|Yes| |
-|07 |US 01.02.03 |5|M|No| |
-|08 |US 01.02.04 |5|M|No| |
-|09 |US 01.04.01 |5|M|Yes| |
-|10 |US 01.04.02 |3|M|Yes| |
-|11 |US 01.04.03 |3|L|Yes| |
-|12 |US 01.05.01 |8|H|Yes| |
-|13 |US 01.05.02 |5|M|Yes| |
-|14 |US 01.05.03 |3|L|Yes| |
-|15 |US 01.05.04 |2|L|Yes| |
-|16 |US 01.05.05 |2|L|Yes| |
-|17 |US 01.06.01 |5|M|Yes| |
-|18 |US 01.06.02 |2|L|Yes| |
-|19 |US 01.07.01 |5|M|Yes| |
+|01 |US 01.01.01 Join the waiting list for an event |5|L|Yes| |
+|02 |US 01.01.02 Leave the waiting list|3|L|Yes| |
+|03 |US 01.01.03 View open events|3|L|Yes| |
+|04 |US 01.01.04 Filter events by interests and availability|5|M|Yes| |
+|05 |US 01.02.01 Provide name, email, and optional phone|3|L|Yes| |
+|06 |US 01.02.02 Update profile information|3|L|Yes| |
+|07 |US 01.02.03 View registration history and outcomes|5|M|No| |
+|08 |US 01.02.04 Delete profile|5|M|No| |
+|09 |US 01.04.01 Receive notification when selected|5|M|Yes| |
+|10 |US 01.04.02 Receive notification when not selected|3|M|Yes| |
+|11 |US 01.04.03 Opt out of notifications|3|L|Yes| |
+|12 |US 01.05.01 Get another chance if others decline/expire|8|H|Yes| |
+|13 |US 01.05.02 Accept the invitation to register|5|M|Yes| |
+|14 |US 01.05.03 Decline the invitation|3|L|Yes| |
+|15 |US 01.05.04 View the total number of users on the waiting list|2|L|Yes| |
+|16 |US 01.05.05 View the lottery criteria|2|L|Yes| |
+|17 |US 01.06.01 View event details by scanning QR code|5|M|Yes| |
+|18 |US 01.06.02 Join the waiting list from the event details page|2|L|Yes| |
+|19 |US 01.07.01 Be identified by device (passwordless sign-in)|5|M|Yes| |
 
 ## Organizer:
 | # | User Story | Story Point | Risk Level | Half-Way Checkpoint? | Notes |
