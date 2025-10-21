@@ -1,1 +1,1 @@
-![CRC_Chart_v1](https://github.com/CMPUT301-Project-Team-dexter/dexter-HelloWorld/blob/6136ac56fa28e775722f8e23406327a03b11ca45/doc/CRC_v1.png)
+![CRC_Chart_v1](https://github.com/CMPUT301-Project-Team-dexter/dexter-HelloWorld/blob/0b053c94502fbc36f35b5e57e91bc0acc18c36f4/doc/CRC_version1.png)
