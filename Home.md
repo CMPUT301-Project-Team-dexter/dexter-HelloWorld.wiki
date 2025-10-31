@@ -1,4 +1,5 @@
 # Welcome to the dexter-HelloWorld wiki!
+[Weekly Planning - Google Sheets](https://docs.google.com/spreadsheets/d/1CU3pjWfugTBjtNJat0bMJGZQtNFugtX0rOJxroYggVc/edit?usp=sharing)
 
 ### Team Members:
 - chenxua2
